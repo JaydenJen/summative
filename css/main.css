@@ -1,0 +1,122 @@
+
+*{margin: 0; padding:0;}
+
+.header {
+    background-color: darkgreen;
+    color:white;
+    padding:15px;
+    display:flex;
+    padding:10px;
+    position:sticky;
+    top:0px;
+}
+.logo {
+    text-align: left;
+    font-size: 20px;
+    padding-top:5px; 
+    padding-left: 15px;
+}
+.Slogan {
+    font-size:32px;
+    color: aquamarine;
+    padding-left: 15px;
+}
+.header a {
+    padding:10px;
+}
+
+footer {
+    background-color:black;
+    color: white;
+    padding:30px;
+    text-align:center;
+    height:50px;
+    margin:30px;  
+}
+
+.hero {
+    width:100%;
+    margin-bottom:50px;
+}
+
+main {
+    color:red;
+    align-items: center;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+
+/* Table Starter */
+#schedule-table { 
+    border-collapse:collapse;
+    border:1px black;
+    padding:5px;
+}
+.grid {
+    grid-template-columns: auto;
+    text-align:center;
+}
+.acupimg {
+    width: 100%;
+    height:auto;
+
+}
+.thign {
+    text-align:center;
+
+}
+.head {
+    text-align: center;
+}
+.index {
+    margin-left:100px;
+}
+.first-box {
+    padding:30px;
+    display:grid; 
+    grid-template-columns:repeat 12,6; 
+    gap:5px;
+}
+.visit-images {
+    width:100px;
+    height:auto;
+    border-color:black;
+    border-width:30px;
+}
+.mass {
+    width:100%;
+    height : auto;
+}
+
+
+/* Grid Box Starter */
+/* REMEMBER 1: There are placeholders in the rule, please change them accordingly */
+/* REMEMBER 2: This is to initiate grid display, you still need to assign rules for its children to determine how many grid columns they take up respectively */
+.grid-container { 
+    display:grid; 
+    grid-template-columns:repeat([number of times],[unit]); 
+    gap:[value]
+}
+/*
+How to write CSS rule:
+target { rule-name: rule-value; }
+
+Possible Target:
+- HTML element (<header>)
+- Elements w/ Assigned Class (.grid-box)
+- Elements w/ Assigned ID (#menu)
+
+Example:
+1. Change text color in a container with assigned class name "demo"
+.demo { 
+    color:red;
+}
+
+2. 2px black border with 15px padding all around for an element with assigned class name "box" in a container with assigned class name "grid-container"
+.grid-container .box {
+    border:2px solid black;
+    padding:15px;
+*/
+
+/* Content Starter */
